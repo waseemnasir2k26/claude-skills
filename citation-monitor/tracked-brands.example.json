@@ -1,0 +1,14 @@
+{
+  "brands": [
+    {
+      "name": "YourBrand",
+      "keywords": ["AI agency", "AEO consultant", "n8n consultant"],
+      "niche": "AI automation"
+    },
+    {
+      "name": "CompetitorA",
+      "keywords": ["AEO audit tool", "LLM citation tracker", "brand mention monitor"],
+      "niche": "AEO SaaS"
+    }
+  ]
+}

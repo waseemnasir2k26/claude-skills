@@ -1,0 +1,79 @@
+{
+  "name": "Your Name",
+  "contact": {
+    "email": "you@example.com",
+    "phone": "+00 000 000 0000",
+    "linkedin": "linkedin.com/in/your-handle",
+    "github": "github.com/your-github-handle",
+    "web": "yoursite.example.com"
+  },
+  "location": {
+    "citizenship": "Your Country",
+    "current": "Your City, Country",
+    "timezone": "GMT+0",
+    "overlap_note": "note any timezone overlap with target market here",
+    "availability": ["Remote", "Hybrid", "Relocation"]
+  },
+  "languages": [
+    "English (fluent, written and spoken)",
+    "Add another language (proficiency level)"
+  ],
+  "headline_company": "Your Agency",
+  "headline_role": "Founder & Automation Lead",
+  "headline_dates": "Mon YYYY – Present · Remote",
+  "headline_blurb": "One-sentence summary of who you serve and what you build. Example: AI workflows, ecommerce growth, CRO, and CX automation for clients across multiple industries.",
+
+  "bullet_bank": {
+    "ecom_cro": [
+      "Built and shipped server-side conversion tracking (e.g. Meta Pixel + Conversion API) for a client landing page, with event dedup and CRM-to-booking webhook flow.",
+      "Shipped multiple DTC funnels for a wellness brand. Full lifecycle: research, design, conversion-tuned landing page, deploy, measure.",
+      "Launched a digital-products storefront system with a multi-niche launch plan and catalog-scaling and listing-CRO playbook.",
+      "Built an autonomous AI copywriter loop for bulk product-page copy, ad hooks, and SEO content with built-in voice and humanizer linting."
+    ],
+    "ai_workflows": [
+      "Designed an AI-powered content engine. An n8n + LLM pipeline generates 60 days of cross-channel campaigns from one brief. Reduced client content-ops time from approximately 8 hours per week to 30 minutes.",
+      "Productized a multi-LLM brand-mention monitor across major models, writing to a local database and producing weekly markdown reports. Reusable for competitor research and content-insight workflows.",
+      "Productized AI-infrastructure services (multi-agent systems, RAG systems, agent SDK packages, MCP server delivery). All scoped and SOP'd as repeatable delivery packages.",
+      "Stood up an internal ops dashboard. A private web app aggregating repository, revenue, and task data into tabs, auto-refreshing on a schedule."
+    ],
+    "cx_automation": [
+      "Built a billing-support chatbot for a logistics client. An n8n + LLM + WhatsApp Business API flow auto-classifies queries, fetches data, and routes edge cases to human ops. Targeting 70%+ deflection.",
+      "Shipped an LMS for a healthcare LMS client. WordPress plus custom plugins. Automated student onboarding and payment-to-enrollment-to-email-drip flow. Live in production.",
+      "Designed a CRM social-planner content engine. An n8n pipeline generates and publishes 60 days of cross-channel content from a single brief.",
+      "Stood up a headless CMS portal with seeded services and a custom block renderer, on a VPS deploy pipeline."
+    ],
+    "delivery": [
+      "Delivered a website, brand kit, and launch social pack for a recovery-services client. Async client, zero sync calls.",
+      "Ongoing graphic-novel client engagement spanning many chapters.",
+      "Healthcare LMS engagement closed and paid in full, with an expansion proposal sent."
+    ],
+    "generative_ai": [
+      "Productized multi-agent systems as a repeatable delivery package (tiered pricing). Includes orchestrator agent, worker agents, shared memory, evaluation harness, and deployment runbook. Built on an agent SDK.",
+      "Productized MCP Server delivery (tiered pricing). Custom Model Context Protocol servers exposing tools, resources, and prompts to LLM hosts. Includes server scaffolding, transport layer, tool schema validation, and host integration testing.",
+      "Productized RAG systems (tiered pricing). Document ingestion to chunking to embedding to vector store to retrieval to reranking to generation. Production-tested on multiple corpora.",
+      "Built a multi-LLM brand-mention monitor data flywheel. Daily scans feed back into query refinement, expanding coverage week over week.",
+      "Built an autonomous AI copywriter loop with multi-agent orchestration: research agent, outline agent, draft agent, voice-lint agent, humanizer agent. Eliminates approximately 80% of manual copywriting overhead.",
+      "Built a logistics multi-agent system for a logistics client. WhatsApp Business API ingress + LLM classifier + n8n state machine + CRM. Handles billing, status, and document-request flows with a safe human-handoff path."
+    ],
+    "healthcare": [
+      "Shipped a healthcare education LMS for a healthcare LMS client. WordPress plus custom plugins. Automated onboarding, payment-to-enrollment-to-email-drip flow, role-based content gating, and audit log. Closed and paid in full.",
+      "Delivered a website, brand kit, and launch social pack for a recovery-services client.",
+      "Healthcare-adjacent comfort with regulated-data sensitivity, audit logs, role-based access, and compliance-aware automation patterns."
+    ]
+  },
+
+  "skill_categories": {
+    "generative_ai": "Multi-agent systems, MCP servers (Model Context Protocol), RAG pipelines, prompt engineering, prompt caching, agent SDKs, fine-tuning workflows, evaluation harnesses",
+    "ecommerce": "Shopify, Shopify Plus, Liquid, Shopify theme sections, metafields, Etsy, WooCommerce, headless CMS",
+    "paid_lifecycle": "Meta Ads, Meta Pixel, Conversion API server-side tracking, Google Ads, GA4, email and SMS flows, CRM automation, WhatsApp and Instagram messaging",
+    "cro_analytics": "Hypothesis design, A/B testing, PDP optimization, PLP optimization, cart and checkout optimization, Hotjar, Microsoft Clarity, PostHog, GA4",
+    "ai_llm": "Major LLMs (Claude, ChatGPT, Gemini, Perplexity), agent SDKs, MCP servers, RAG, multi-agent workflows, prompt SOPs, vector databases (Pinecone, Qdrant, pgvector)",
+    "automation": "n8n (self-hosted and cloud), Make, Zapier, Retool, Pipedream, GitHub Actions",
+    "integration": "REST APIs, GraphQL, webhooks, OAuth, OpenAPI, Postman, JSON schema, idempotency patterns, retry patterns",
+    "cx_ops": "CRM platforms, WhatsApp and Instagram messaging, Twilio, ticket-routing AI, Calendly, Cal.com, Slack webhooks",
+    "web_perf": "HTML, CSS, TypeScript, JavaScript, Next.js, Node.js, Core Web Vitals, image and script optimization, schema markup, technical SEO",
+    "languages_infra": "TypeScript, JavaScript, Node.js, Python, Next.js, headless CMS, SQLite, Postgres, Vercel, VPS hosting, Docker",
+    "tooling": "Figma, Notion, Airtable, Linear, GitHub, Vercel, VPS hosting, Docker",
+    "delivery": "Async-first, written-doc culture, GitHub Projects, Linear, milestone-tracked PRs, observability dashboards"
+  }
+}

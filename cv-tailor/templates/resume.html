@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{NAME}} — {{ROLE_TITLE}}</title>
+<style>
+  @page { size: A4; margin: 14mm 14mm 14mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    font-size: 10.2pt;
+    line-height: 1.45;
+    margin: 0;
+    padding: 0;
+  }
+  header { border-bottom: 2px solid #1a1a1a; padding-bottom: 8px; margin-bottom: 12px; }
+  h1 { margin: 0 0 2px 0; font-size: 22pt; letter-spacing: -0.3px; }
+  .role { font-size: 11.5pt; font-weight: 600; color: #444; margin-bottom: 4px; }
+  .contact { font-size: 9.7pt; color: #555; }
+  h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 1.4px;
+    margin: 14px 0 6px 0;
+    padding-bottom: 3px;
+    border-bottom: 1px solid #bbb;
+    color: #1a1a1a;
+  }
+  h3 { font-size: 10.8pt; margin: 8px 0 2px 0; }
+  p { margin: 4px 0; }
+  ul { margin: 4px 0 4px 0; padding-left: 18px; }
+  li { margin-bottom: 3px; }
+  .summary { margin: 0; }
+  .skills p { margin: 3px 0; }
+  .skills strong { color: #333; }
+  .job-header { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-meta { font-size: 9.5pt; color: #666; font-style: italic; }
+  .fit-list li { margin-bottom: 4px; }
+  .fit-list strong { color: #1a1a1a; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>{{NAME}}</h1>
+  <div class="role">{{ROLE_TITLE}}</div>
+  <div class="contact">
+    {{LOCATION_LINE}}<br>
+    Open to: {{AVAILABILITY}}<br>
+    Email: {{EMAIL}} · Phone / WhatsApp: {{PHONE}}<br>
+    LinkedIn: {{LINKEDIN}} · GitHub: {{GITHUB}} · Web: {{WEB}}
+  </div>
+</header>
+
+<h2>Summary</h2>
+<p class="summary">{{SUMMARY}}</p>
+
+<h2>Core Skills</h2>
+<div class="skills">
+{{SKILLS_BLOCKS}}
+</div>
+
+<h2>Selected Experience</h2>
+<div class="job-header">
+  <h3>{{HEADLINE_ROLE}} — {{HEADLINE_COMPANY}}</h3>
+  <span class="job-meta">{{HEADLINE_DATES}}</span>
+</div>
+<p style="margin:2px 0 4px 0;">{{HEADLINE_BLURB}}</p>
+<ul>
+{{EXPERIENCE_BULLETS}}
+</ul>
+
+<h2>{{SECONDARY_SECTION_TITLE}}</h2>
+<ul>
+{{PROGRAMMES_OR_WORKFLOWS}}
+</ul>
+
+<h2>Why I Fit This Role</h2>
+<ul class="fit-list">
+{{FIT_LIST}}
+</ul>
+
+<h2>Education and Continuous Learning</h2>
+<p>Self-directed. Active learning across Anthropic documentation, n8n cookbooks, MCP specification, Shopify developer documentation, GA4, and Core Web Vitals patterns.</p>
+
+<h2>Languages</h2>
+<p>{{LANGUAGES}}</p>
+
+</body>
+</html>
