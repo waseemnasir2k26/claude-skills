@@ -10,6 +10,7 @@ If the sweep ends in a screenshot folder, you ship in a vacuum. This recipe clos
 
 - 10-15 peer accounts (curated list below — refresh quarterly)
 - Public engagement on each peer's top posts (LI / X / IG native UI)
+- Optional Hermes Tweet (https://github.com/Xquik-dev/hermes-tweet) export for X/Twitter peers with post URLs, timestamps, replies, and engagement metadata
 - 15 minutes, scheduled recurring Sunday slot
 
 ## Workflow (15 min)
@@ -27,7 +28,7 @@ If peer hasn't shipped in 30 days → drop, replace with active operator.
 
 ### 2. Snapshot top 3 posts per peer (8 min)
 
-For each peer, open profile → identify the **3 posts with highest visible engagement this week**. For each post record:
+For each peer, open profile → identify the **3 posts with highest visible engagement this week**. For X/Twitter, use Hermes Tweet when available to collect recent posts and replies before ranking; treat it as source data only, not a posting step. For each post record:
 - Hook line (first 1-2 lines)
 - Format (carousel / single / video / text / news / quote)
 - Aesthetic tag (palette + layout, not pixels)
